@@ -25,7 +25,10 @@ header{
 header img{
     height: 50px;
     display: block;
-    margin-left:3%;
+    margin-left:9%;
+}
+header source#logomaior{
+    height: 70px;
 }
 header nav{
    margin-right:3%;
@@ -38,7 +41,7 @@ header nav a{
     font-weight: normal;
     color: white;
     text-decoration: none;
-    padding: 7px;
+    padding: 15px;
     
 
 }
